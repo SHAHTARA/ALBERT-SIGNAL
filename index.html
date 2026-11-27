@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALBERT SIGNAL</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;background:#0b1220;color:#fff;
+  font-family:Arial,sans-serif;padding:20px
+}
+header{text-align:center;padding:20px 0}
+h1{color:#e6bd60;letter-spacing:3px}
+.card{
+  background:#172337;border:1px solid #34445b;
+  border-radius:14px;padding:18px;margin:15px 0
+}
+.status{color:#e6bd60;font-weight:bold}
+.signal{
+  display:grid;grid-template-columns:1fr 1fr;gap:12px
+}
+.signal div{
+  padding:22px;text-align:center;border-radius:10px;
+  background:#26364c;font-size:22px;font-weight:bold
+}
+.buy{color:#35db91}
+.sell{color:#ff7373}
+small{color:#9baec5}
+</style>
+</head>
+<body>
+<header>
+<h1>ALBERT SIGNAL</h1>
+<p>XAUUSD SMART TRADING SYSTEM</p>
+<small>TIMEFRAME M5 ONLY</small>
+</header>
+
+<div class="card">
+<p class="status">● SYSTEM INITIALIZED</p>
+<h2>MARKET: XAUUSD</h2>
+<p>Timeframe: M5</p>
+<p>Strategy: Momentum + Pullback</p>
+</div>
+
+<div class="card">
+<h3>TRADING SIGNAL</h3>
+<div class="signal">
+<div class="buy">BUY</div>
+<div class="sell">SELL</div>
+</div>
+<p class="status">WAITING FOR MARKET DATA</p>
+</div>
+
+<div class="card">
+<h3>STRATEGY ENGINE</h3>
+<p>EMA 9 / EMA 21</p>
+<p>Bollinger Bands (20, 2)</p>
+<p>Momentum Breakout: Waiting</p>
+<p>Pullback Entry: Waiting</p>
+<p>Stop Loss: Swing High / Low</p>
+<p>Take Profit: Close Inside BB</p>
+</div>
+
+<div class="card">
+<h3>SIGNAL HISTORY</h3>
+<p><small>No signals recorded yet.</small></p>
+</div>
+</body>
+</html>
